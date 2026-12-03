@@ -1,0 +1,41 @@
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+appsettings.json
+appsettings.*.json
+secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Build output
+bin/
+obj/
+.vs/
+node_modules/
+dist/
+.angular/
+
+# Local files
+*.user
+*.suo
+*.log
+*.bak
+*.zip
+*.7z
+
+# Database files and exports
+*.mdf
+*.ldf
+*.bak
+*.bacpac
+*.csv
+*.xlsx
+*.xls
+
+# IDE
+.idea/
+.vscode/
