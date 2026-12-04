@@ -172,3 +172,81 @@ The workflow includes:
 
 
 
+\# Jerwora Garage ERP
+
+
+
+\## Code Vision | Software Portfolio
+
+
+
+A modern garage and automotive service management ERP.
+
+
+
+\### Technology Stack
+
+\- ASP.NET Core Web API
+
+\- .NET 10
+
+\- Angular
+
+\- SQL Server
+
+\- REST API
+
+
+
+\### Main Modules
+
+\- Dashboard
+
+\- Customer Management
+
+\- Vehicle Management
+
+\- Work Orders
+
+\- Job Cards
+
+\- Mechanics
+
+\- Spare Parts Inventory
+
+\- Purchases and Sales
+
+\- Invoices and Payments
+
+\- Accounting
+
+\- Financial Reports
+
+
+
+\### Architecture
+
+\- Backend: ASP.NET Core Web API
+
+\- Frontend: Angular
+
+\- Database: Microsoft SQL Server
+
+
+
+\### Screenshots
+
+Coming soon.
+
+
+
+\### Developer
+
+Code Vision
+
+
+
+https://codevisionbh.com
+
+
+
